@@ -1,0 +1,1 @@
+Each Character object needs to be an AnimatedSprite node. Each Animation should be a separate Animation within that Node's SpriteFrames. Make sure that your spelling matches what you use in your scripts, and it will select automatically. Check the included example for more information.
