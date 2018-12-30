@@ -10,21 +10,19 @@ If your game resolution is 1280x720 at the time of loading the constants file, i
 Positions["left"] = { "x" : (1280 * 0.3), "y" : (720 * 0.5) }
 ```
 
-Next is the Character Node, and it's Emotion Nodes. Each Character must have an AnimatedSprite Node in Godot that is a child of the "Characters" Node2D in Display.tscn. The constructor for these is as follows:
+Next is the Character Node. Each Character must have an AnimatedSprite Node in Godot that is a child of the "Characters" Node2D in Display.tscn. The constructor for these is as follows:
 
 ```
 Character tom = "Tom"
-Emotion happy
-Emotion sad
 ```
 
 This compiles to:
 
 ```
-Characters["tom"] = { "happy" : 0, "path" : "Characters/Tom", "sad" : 1 }
+Characters["tom"] = { "path" : "Characters/Tom" }
 ```
 
-The path is automagically converted to a child of the Characters node, and Emotions are compiled to an enumeration that represents the index of that particular frame in the AnimatedSprite object.
+The path is automagically converted to a child of the Characters node, while later referenced Animations are simply the name of an Animation in the AnimatedSprite object.
 
 
 
