@@ -11,9 +11,6 @@ CHARACTERS: //The Characters header declares the beginning of character declarat
 
 Character paul = "Paul" //The constructor for a Character object gives it a reference value and a PATH to its controller Node in Godot. "Paul" could be replaced with "res://assets/scenes/Paul.tscn" or something if you do your own implementation
 
-Emotion happy
-Emotion sad //The Emotion keyword is basically an enum in dictionary form. Characters["paul"]["happy"] will return 0, and Characters["paul"]["sad"] will return 1.
-
 BACKDROPS: //The Backdrops header declares the beginning of backdrop declarations
 
 Backdrop school = "School" //The constructor for a Backdrop object. Again, reference and the name of its controller Node
@@ -24,13 +21,13 @@ And here is an example of a script file syntax:
 ```
 scene [Backdrop] //Swaps the current backdrop with the specified one.
 
-show [Character] [Emotion] at [Position] //Character, Emotion, and Position should all be constants declared in your constants file!
+show [Character] [Animation] at [Position] //Character and Position should all be constants declared in your constants file!
 
-show [Character] [Emotion] [Position] //A 3-character less verbose version of the previous statement, for the lazy
+show [Character] [Animation] [Position] //A 3-character less verbose version of the previous statement, for the lazy
 
 hide [Character]
 
-[Character] [Emotion] "String of dialogue" //This updates the Character's image and displays the dialogue
+[Character] [Animation] "String of dialogue" //This updates the Character's image and displays the dialogue
 
 [Character] "String of dialogue" //This dislpays the dialogue without updating the Character's image
 ```
