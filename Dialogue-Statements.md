@@ -14,4 +14,6 @@ dialogue[index] = { "action" : "dialogue", "char" : "[Character]", "emote" : "[A
 dialogue[index] = { "action" : "dialogue", "char" : "[Character]", "string" : "String of dialogue" }
 ```
 
+As of version 1.3, you can use anonymous dialogue by not specifying a Character or Animation. You can also use "centered" to display text at the center of the screen.
+
 The statement updates the Character node to match the specified Animation, and then displays the dialogue and name in the dialogue box.
