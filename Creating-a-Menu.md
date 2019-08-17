@@ -1,14 +1,9 @@
-Menus in SukiGD are slightly different from RenPy. The main difference is the use of the "option" keyword. This is what a menu declaration looks like:
+Menus in XDL are different from RenPy. The main difference is the use of the "option" keyword. This is what a menu declaration looks like:
 
 ```
 menu:
-    option "Option 1":
-        [Dialogue]
-        return
-    option "Option 2":
-        [Dialogue]
-        return
-    end
+    option "Option 1" <call||jump> labelName1
+    option "Option 2" <call||jump> labelName2
 ```
 
-Each option creates an Anonymous Label, which is pushed onto the stack. The "end" keyword signifies the end of the menu block.
+Where it says <call||jump>, simply write either call or jump, depending on which protocol you want to use.
