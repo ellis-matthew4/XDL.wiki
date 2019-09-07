@@ -1,4 +1,4 @@
-**Welcome to the SukiGD wiki!**
+**Welcome to the XDL wiki!**
 
 A dialogue system that uses a simple scripting language based on RenPy, but compiles to a JSON format built for Godot
 
